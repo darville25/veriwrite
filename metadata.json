@@ -1,0 +1,8 @@
+{
+  "name": "VeriWrite - Remote Writing Platform",
+  "description": "A premium remote writing jobs platform with a gated onboarding system, training programs, and verified job access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
